@@ -4,7 +4,10 @@
  * @param {number} cookTimeMinutes - Cooking time in minutes
  * @returns {number} - Total cooking time in minutes
  */
-function calculateTotalCookingTime(prepTimeMinutes, cookTimeMinutes) {
+export default function calculateTotalCookingTime(
+  prepTimeMinutes,
+  cookTimeMinutes
+) {
   if (
     typeof prepTimeMinutes !== "number" ||
     typeof cookTimeMinutes !== "number"
